@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>画圆练习</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>画圆练习</h1>
+    </header>
+
+    <section class="canvas-section">
+      <div class="canvas-wrap">
+        <canvas id="canvas" width="400" height="400"></canvas>
+        <div id="countdown" class="countdown hidden">3</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button type="button" id="btnStart" class="btn btn-primary">开始</button>
+      <div id="resultPanel" class="result-panel hidden">
+        <div class="score-wrap">
+          <span id="scoreNum" class="score-num">0</span>
+          <span id="gradeBadge" class="grade-badge">C</span>
+        </div>
+        <p id="resultComment" class="result-comment"></p>
+        <p class="result-hint">参考圆与你的轨迹对比</p>
+      </div>
+      <div id="invalidTip" class="invalid-tip hidden">画完整个圆哦～</div>
+    </section>
+
+    <section class="history-section">
+      <h2>历史记录</h2>
+      <div class="stats">
+        <span id="statRecent10">最近10次平均：--</span>
+        <span id="statMax">历史最高：--</span>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="chart" width="300" height="120"></canvas>
+      </div>
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
